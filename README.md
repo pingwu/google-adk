@@ -17,7 +17,7 @@ This project is a **Docker-first implementation** of Google's official Agent Dev
 ### Prerequisites
 - Docker Desktop installed and running
 - Google AI Studio API key ([Get yours here](https://aistudio.google.com/app/apikey))
-- Gemini CLI installed ([Installation guide](https://ai.google.dev/gemini-api/docs/cli)) *(optional)*
+- Gemini CLI installed ([Installation guide](https://github.com/google-gemini/gemini-cli)) *(highly recommended)*
 
 ### 1. Clone and Configure
 ```bash
@@ -126,7 +126,7 @@ curl -I http://localhost:8080
 
 ## 🚀 **Next Steps**
 
-### Customization with Gemini CLI *(Optional)*
+### Customization with Gemini CLI *(Highly Recommended)*
 ```bash
 # Generate new agent tools
 gemini generate "Create a marketing analysis tool for the ADK agent"
