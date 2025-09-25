@@ -1,0 +1,19 @@
+services:
+  marketing-agent:
+    build: .
+    ports:
+      - "8080:8000"
+    environment:
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY}
+      - GOOGLE_GENAI_USE_VERTEXAI=${GOOGLE_GENAI_USE_VERTEXAI:-false}
+      - AGENT_NAME=${AGENT_NAME:-marketing_agent}
+      - MODEL_NAME=${MODEL_NAME:-gemini-2.0-flash}
+    volumes:
+      # Mount ADK agent code for live development
+      - ./multi_tool_agent:/app/multi_tool_agent
+      - ./examples:/app/examples
+    env_file:
+      - .env
+    restart: unless-stopped
+    stdin_open: true
+    tty: true
