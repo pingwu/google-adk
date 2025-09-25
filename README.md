@@ -1,6 +1,8 @@
 # Google ADK Marketing Agent Framework
 
-A **Docker-first implementation** of Google's official Agent Development Kit (ADK). This project provides a containerized environment for running Google ADK agents without requiring local Python installation, following the official [ADK Quickstart Guide](https://google.github.io/adk-docs/get-started/quickstart/).
+> **Note:** This project is a community-driven, Docker-first implementation of Google's official [ADK Quickstart Guide](https://google.github.io/adk-docs/get-started/quickstart/). It is not an official Google product.
+
+This project is a **Docker-first implementation** of Google's official Agent Development Kit (ADK), designed to get you up and running with the [ADK Quickstart Guide](https://google.github.io/adk-docs/get-started/quickstart/) in a containerized environment.
 
 ## 🎯 **What This Is**
 
@@ -19,7 +21,7 @@ A **Docker-first implementation** of Google's official Agent Development Kit (AD
 
 ### 1. Clone and Configure
 ```bash
-git clone https://github.com/your-username/google-adk.git
+git clone https://github.com/pingwu/google-adk.git
 cd google-adk
 
 # Copy environment template
@@ -46,27 +48,6 @@ docker compose up --build
    - "Tell me both the weather and time in New York"
 3. **View Events**: Check the "Events" tab to see function calls and responses
 4. **Interactive Development**: Modify code in `multi_tool_agent/agent.py` and see changes immediately
-
-## 🏗️ **Project Structure**
-
-Following Google's official ADK structure:
-
-```
-google-adk/
-├── README.md                    # This file
-├── docker-compose.yml           # Docker orchestration
-├── Dockerfile                   # Container setup with ADK
-├── .env.example                # Environment template
-├── .env                        # Your API key (git ignored)
-├── requirements.txt            # Python dependencies (google-adk)
-├── multi_tool_agent/           # Official ADK agent structure
-│   ├── __init__.py            # Python package file
-│   ├── agent.py               # Agent with weather/time tools
-│   └── .env                   # Agent-specific environment
-└── examples/
-    ├── marketing_scenarios.md  # Additional example queries
-    └── gemini-cli-demo.md     # Customization examples
-```
 
 ## 🔧 **How It Works**
 
